@@ -1,0 +1,55 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "chefkitchen921589375",
+          "appId": "1:688833998787:android:782749b3fb591786ee1776",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "chefkitchen921589375",
+          "configurations": {
+            "android": "1:688833998787:android:782749b3fb591786ee1776",
+            "ios": "1:688833998787:ios:d920c53021708b31ee1776",
+            "macos": "1:688833998787:ios:d920c53021708b31ee1776",
+            "web": "1:688833998787:web:edf39d95124d63e8ee1776",
+            "windows": "1:688833998787:web:cc089e14c9840fa4ee1776"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ],
+      "predeploy": [
+        "npm --prefix \"$RESOURCE_DIR\" run build"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "688833998787",
+    "project_id": "chefkitchen921589375",
+    "storage_bucket": "chefkitchen921589375.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:688833998787:android:782749b3fb591786ee1776",
+        "android_client_info": {
+          "package_name": "com.example.chefkitchen"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-xMRjHxIjSJ1GwQl-N7tvA5a6VX7lM5o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:688833998787:android:f5ab20715d112c00ee1776",
+        "android_client_info": {
+          "package_name": "com.example.sampleapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-xMRjHxIjSJ1GwQl-N7tvA5a6VX7lM5o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

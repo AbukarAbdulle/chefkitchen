@@ -1,0 +1,51 @@
+name: chefkitchen
+description: ChefMate – camera + AI + Firebase auth
+publish_to: 'none'
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  cloud_firestore: ^5.4.4
+  flutter:
+    sdk: flutter
+
+  # Camera (mobile) + web shim via image picker
+  camera: ^0.10.6
+  image_picker: ^1.1.2
+  image_picker_for_web: ^3.0.5
+
+  # ML Kit (mobile only; guarded in code)
+  google_mlkit_image_labeling: ^0.13.0
+  google_mlkit_commons: ^0.9.0
+
+  # Firebase
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+
+  # Google Sign-In (mobile); web uses Firebase popup
+  google_sign_in: ^6.2.1
+
+  # Config + HTTP
+  flutter_dotenv: ^5.1.0
+  http: ^1.2.2
+
+  # Permissions (für Kamera-Zugriff auf mobile)
+  permission_handler: ^11.0.1
+
+  # Platform checks
+  flutter_web_plugins:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.2
+
+flutter:
+  uses-material-design: true
+
+  # Loaded at startup by flutter_dotenv (see lib/main.dart).
+  # Create it from .env.example - it is git-ignored.
+  assets:
+    - .env
